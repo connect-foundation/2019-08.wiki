@@ -1,4 +1,5 @@
 ### Typescript
+- [타입스크립트 기초](https://velog.io/@velopert/typescript-basics)
 
 ### React
 
