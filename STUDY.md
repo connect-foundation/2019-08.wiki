@@ -16,7 +16,7 @@
 
 ### websocket
 
-- [웹 소켓이 등장하게 된 역사적 배경] (https://medium.com/@chullino/http%EC%97%90%EC%84%9C%EB%B6%80%ED%84%B0-websocket%EA%B9%8C%EC%A7%80-94df91988788)
+- [웹 소켓이 등장하게 된 역사적 배경](https://medium.com/@chullino/http%EC%97%90%EC%84%9C%EB%B6%80%ED%84%B0-websocket%EA%B9%8C%EC%A7%80-94df91988788)
 
 ### 메신저 개발시
 
