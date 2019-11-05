@@ -8,6 +8,8 @@
 
 ### ES Lint
 
+- [프리티어,린트, 타입스크립트를 위한 자기 설정법](https://dev.to/benweiser/how-to-set-up-eslint-typescript-prettier-with-create-react-app-3675)
+
 ### Jenkins
 
 ### Jest
