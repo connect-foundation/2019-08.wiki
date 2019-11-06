@@ -1,6 +1,7 @@
 ### Issue Template
 
 - [Bug Report](https://github.com/connect-foundation/2019-08/wiki/Bug-Report-template)
+- [Feature Request](https://github.com/connect-foundation/2019-08/wiki/Feature-Request)
 
 ### 서비스 wiki
 
