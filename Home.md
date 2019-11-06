@@ -1,4 +1,4 @@
-### 레포지토리 isuue Template
+### Issue Template
 
 ### 서비스 wiki
 
