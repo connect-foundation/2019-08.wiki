@@ -14,4 +14,6 @@
 
 ### 토의 & 토론
 
+- [테스트 툴](https://github.com/connect-foundation/2019-08/wiki/%ED%86%A0%EC%9D%98%EC%99%80-%ED%86%A0%EB%A1%A0%EA%B3%BC-%ED%9D%AC%EC%9D%98#%ED%85%8C%EC%8A%A4%ED%8A%B8-%ED%88%B4%EC%97%90-%EB%8C%80%ED%95%9C-%ED%86%A0%EB%A1%A0)
+
 ### 학습이 필요한 부분
