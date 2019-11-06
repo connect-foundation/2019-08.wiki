@@ -16,4 +16,13 @@
 
 - [테스트 툴](https://github.com/connect-foundation/2019-08/wiki/%ED%86%A0%EC%9D%98%EC%99%80-%ED%86%A0%EB%A1%A0%EA%B3%BC-%ED%9D%AC%EC%9D%98#%ED%85%8C%EC%8A%A4%ED%8A%B8-%ED%88%B4%EC%97%90-%EB%8C%80%ED%95%9C-%ED%86%A0%EB%A1%A0)
 
+- [채팅화면 기록 데이터 불러오기에 대한 토의](https://github.com/connect-foundation/2019-08/wiki/%ED%86%A0%EC%9D%98%EC%99%80-%ED%86%A0%EB%A1%A0%EA%B3%BC-%ED%9D%AC%EC%9D%98#%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%EB%8A%A5%EC%97%90-%EB%8C%80%ED%95%9C-%ED%86%A0%EC%9D%98)
+
+- [면담진행시 할 질문리스트 뽑기는 언제](https://github.com/connect-foundation/2019-08/wiki/%ED%86%A0%EC%9D%98%EC%99%80-%ED%86%A0%EB%A1%A0%EA%B3%BC-%ED%9D%AC%EC%9D%98#%EB%A9%B4%EB%8B%B4-%EC%A7%84%ED%96%89%EC%8B%9C-%ED%95%A0-%EC%A7%88%EB%AC%B8%EB%93%A4%EC%97%90-%EB%8C%80%ED%95%9C-%ED%86%A0%EC%9D%98)
+
+- [다중동시접속과 웹소켓에 대해서](https://github.com/connect-foundation/2019-08/wiki/%ED%86%A0%EC%9D%98%EC%99%80-%ED%86%A0%EB%A1%A0%EA%B3%BC-%ED%9D%AC%EC%9D%98#%EB%8F%99%EC%8B%9C%EC%A0%91%EC%86%8D%EA%B3%BC-%EC%9B%B9%EC%86%8C%EC%BC%93)
+
+- [매일아침 일정에 대한 토의]((https://github.com/connect-foundation/2019-08/wiki/%ED%86%A0%EC%9D%98%EC%99%80-%ED%86%A0%EB%A1%A0%EA%B3%BC-%ED%9D%AC%EC%9D%98#%EB%A9%94%EC%8B%9C%EC%A7%95-%EC%84%9C%EB%B2%84%EC%97%90-%EB%8C%80%ED%95%9C-%ED%86%A0%EC%9D%98)
+
+
 ### 학습이 필요한 부분
