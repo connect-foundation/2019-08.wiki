@@ -22,7 +22,7 @@
 
 - [다중동시접속과 웹소켓에 대해서](https://github.com/connect-foundation/2019-08/wiki/%ED%86%A0%EC%9D%98%EC%99%80-%ED%86%A0%EB%A1%A0%EA%B3%BC-%ED%9D%AC%EC%9D%98#%EB%8F%99%EC%8B%9C%EC%A0%91%EC%86%8D%EA%B3%BC-%EC%9B%B9%EC%86%8C%EC%BC%93)
 
-- [매일아침 일정에 대한 토의]((https://github.com/connect-foundation/2019-08/wiki/%ED%86%A0%EC%9D%98%EC%99%80-%ED%86%A0%EB%A1%A0%EA%B3%BC-%ED%9D%AC%EC%9D%98#%EB%A9%94%EC%8B%9C%EC%A7%95-%EC%84%9C%EB%B2%84%EC%97%90-%EB%8C%80%ED%95%9C-%ED%86%A0%EC%9D%98)
+- [매일아침 일정에 대한 토의](https://github.com/connect-foundation/2019-08/wiki/%ED%86%A0%EC%9D%98%EC%99%80-%ED%86%A0%EB%A1%A0%EA%B3%BC-%ED%9D%AC%EC%9D%98#%EB%A9%94%EC%8B%9C%EC%A7%95-%EC%84%9C%EB%B2%84%EC%97%90-%EB%8C%80%ED%95%9C-%ED%86%A0%EC%9D%98)
 
 
 ### 학습이 필요한 부분
