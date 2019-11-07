@@ -30,5 +30,12 @@
 
 - [매일아침 일정에 대한 토의](https://github.com/connect-foundation/2019-08/wiki/%ED%86%A0%EC%9D%98%EC%99%80-%ED%86%A0%EB%A1%A0%EA%B3%BC-%ED%9D%AC%EC%9D%98#%EB%A9%94%EC%8B%9C%EC%A7%95-%EC%84%9C%EB%B2%84%EC%97%90-%EB%8C%80%ED%95%9C-%ED%86%A0%EC%9D%98)
 
+- [슬랙에 가입시킬 것인가 그룹에 가입시킬 것인가.](https://github.com/connect-foundation/2019-08/wiki/%ED%86%A0%EC%9D%98%EC%99%80-%ED%86%A0%EB%A1%A0%EA%B3%BC-%ED%9D%AC%EC%9D%98#%EC%8A%AC%EB%9E%99%EC%97%90-%EA%B0%80%EC%9E%85%EC%9D%84-%EC%8B%9C%ED%82%AC-%EA%B2%83%EC%9D%B8%EA%B0%80-%EA%B7%B8%EB%A3%B9%EC%97%90-%EA%B0%80%EC%9E%85%EC%9D%84-%EC%8B%9C%ED%82%AC%EA%B2%83%EC%9D%B8%EB%8B%A4)
+
+- [DNS url에 대하여](https://github.com/connect-foundation/2019-08/wiki/%ED%86%A0%EC%9D%98%EC%99%80-%ED%86%A0%EB%A1%A0%EA%B3%BC-%ED%9D%AC%EC%9D%98#dns-url%EC%97%90-%EB%8C%80%ED%95%98%EC%97%AC)
+
+- [인증방식 결정](https://github.com/connect-foundation/2019-08/wiki/%ED%86%A0%EC%9D%98%EC%99%80-%ED%86%A0%EB%A1%A0%EA%B3%BC-%ED%9D%AC%EC%9D%98#%EC%9D%B8%EC%A6%9D%EB%B0%A9%EC%8B%9D%EC%97%90-%EB%8C%80%ED%95%B4%EC%84%9C-%EC%96%B4%EB%96%BB%EA%B2%8C-%ED%95%98%EB%8A%94-%EA%B2%8C-%EC%A2%8B%EC%9D%84%EA%B9%8C)
+
+- [기능기획과 화면기획중 무엇을 먼저 시도해야할지](https://github.com/connect-foundation/2019-08/wiki/%ED%86%A0%EC%9D%98%EC%99%80-%ED%86%A0%EB%A1%A0%EA%B3%BC-%ED%9D%AC%EC%9D%98#%EA%B8%B0%EB%8A%A5-%EA%B8%B0%ED%9A%8D%EC%84%9C-%ED%99%94%EB%A9%B4%EA%B8%B0%ED%9A%8D%EC%84%9C-%EB%AC%B4%EC%97%87%EC%9D%84-%EB%A8%BC%EC%A0%80%ED%95%B4%EC%95%BC%ED%95%A0%EA%B9%8C)
 
 ### 학습이 필요한 부분
