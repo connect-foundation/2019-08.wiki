@@ -14,6 +14,19 @@
 - #### [Commit 규칙](https://github.com/connect-foundation/2019-08/wiki/Commit-%EA%B7%9C%EC%B9%99)
 
 - #### 프로젝트 규칙
+	- projects / milestone
+		- 실제 개발해야할 피쳐들을 projects 에 이슈로 올린다.
+		- 매주 Iteration 을 정해서 작업해야할 목표 작업량을 산출하여 개발한다.
+		- 개발자 지정
+
+	- 배포 전략
+		- CI 도구 : Github Actions
+		- master 브랜치 
+			- 코드 스타일 분석, 테스트, 빌드 진행한다.
+			- 브랜치에 merge 될 때마다, master server에 배포한다.
+		- develop 브랜치  
+			- 코드 스타일 분석, 테스트, 빌드 진행한다.
+			- 12:00 자정에만 dev-server 에 배포한다.
 
 - #### Issue Template document
 
@@ -28,7 +41,15 @@
 
 ---
 ### 코딩 컨벤션
-
+	- Es Lint를 사용한다.
+	- Typescript를 사용한다.
+	- client는 함수형 react 컴포넌트를 사용한다.
+	- 그 외의 기능 부분은 class를 사용한다.
+	- 파일명은 소문자로 한다.
+	- 대부분의 변수명은 카멜케이스로한다.
+	- 설정값은 대문자 언더스코어
+	- 함수는 동사 혹은 전치사형으로 한다.
+	- 이 문서에 필요를 느낄시 원하는 코딩 컴벤션을 추가하고 
 ---
 ### 서비스 wiki
 
