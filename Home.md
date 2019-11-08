@@ -1,13 +1,14 @@
 ### [Ground Rule](https://github.com/connect-foundation/2019-08/wiki/Ground-Rule)
 
 ---
-### [GitHub 사용규칙]()
+### GitHub 사용규칙
 
-#### Branch 전략
+#### [Branch 전략](https://github.com/connect-foundation/2019-08/wiki/Branch-%EC%A0%84%EB%9E%B5)
 
 #### PR 규칙
 
 #### Commit 규칙
+##### 제목
 ```포멧 : {prefix}: {변경 내용}```
 - prefix
 	- 기능 추가 : feat:
@@ -16,6 +17,8 @@
 	- 잡다한 일 : chore
 	- 리팩토링 : refactor:
 	- 파일추가 : add:
+##### 본문
+'
 
 
 #### Issue Template document
