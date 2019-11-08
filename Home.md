@@ -1,6 +1,7 @@
 ### [Ground Rule](https://github.com/connect-foundation/2019-08/wiki/Ground-Rule)
 
-### [GitHub 사용규칙]
+---
+### [GitHub 사용규칙]()
 
 #### Branch 전략
 
