@@ -3,7 +3,7 @@
 ---
 ### GitHub 사용규칙
 
-#### [Branch 전략](https://github.com/connect-foundation/2019-08/wiki/Branch-%EC%A0%84%EB%9E%B5)
+- #### [Branch 전략](https://github.com/connect-foundation/2019-08/wiki/Branch-%EC%A0%84%EB%9E%B5)
 
 #### PR 규칙
 
