@@ -5,22 +5,22 @@
 
 - #### [Branch 전략](https://github.com/connect-foundation/2019-08/wiki/Branch-%EC%A0%84%EB%9E%B5)
 
-#### PR 규칙
+- #### PR 규칙
 
-#### [Commit 규칙](https://github.com/connect-foundation/2019-08/wiki/Commit-%EA%B7%9C%EC%B9%99)
+- #### [Commit 규칙](https://github.com/connect-foundation/2019-08/wiki/Commit-%EA%B7%9C%EC%B9%99)
 
-#### 프로젝트 규칙
+- #### 프로젝트 규칙
 
-#### Issue Template document
+- #### Issue Template document
 
-- [Bug Report](https://github.com/connect-foundation/2019-08/wiki/Bug-Report-template)
-	- 버그발생시 사용하는 이슈 템플릿
-- [Feature Request](https://github.com/connect-foundation/2019-08/wiki/Feature-Request)
-	- 백로그에 작성된 혹은 스프린트당시 작성된 피쳐를 제외하고 당장 추가해볼만한 혹은 추가해야하는 피쳐를 설명하는 이슈 템플릿
-- [Help](https://github.com/connect-foundation/2019-08/wiki/Help)
-	- 도움이 필요하거나 질문이 있을 때 사용하는 이슈 템플릿
-- [Feature](https://github.com/connect-foundation/2019-08/wiki/Feature)
-	- 백로그 피쳐를 이슈에 올릴때 사용하는 이슈 템플릿
+	- [Bug Report](https://github.com/connect-foundation/2019-08/wiki/Bug-Report-template)
+		- 버그발생시 사용하는 이슈 템플릿
+	- [Feature Request](https://github.com/connect-foundation/2019-08/wiki/Feature-Request)
+		- 백로그에 작성된 혹은 스프린트당시 작성된 피쳐를 제외하고 당장 추가해볼만한 혹은 추가해야하는 피쳐를 설명하는 이슈 템플릿
+	- [Help](https://github.com/connect-foundation/2019-08/wiki/Help)
+		- 도움이 필요하거나 질문이 있을 때 사용하는 이슈 템플릿
+	- [Feature](https://github.com/connect-foundation/2019-08/wiki/Feature)
+		- 백로그 피쳐를 이슈에 올릴때 사용하는 이슈 템플릿
 
 ---
 ### 코딩 컨벤션
