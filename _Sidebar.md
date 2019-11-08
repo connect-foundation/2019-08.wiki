@@ -1,2 +1,3 @@
 - Home
-	- GR
+	- Ground Rule
+	- Github 사용규칙
