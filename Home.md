@@ -9,6 +9,8 @@
 
 #### [Commit 규칙](https://github.com/connect-foundation/2019-08/wiki/Commit-%EA%B7%9C%EC%B9%99)
 
+#### 프로젝트 규칙
+
 #### Issue Template document
 
 - [Bug Report](https://github.com/connect-foundation/2019-08/wiki/Bug-Report-template)
@@ -19,6 +21,9 @@
 	- 도움이 필요하거나 질문이 있을 때 사용하는 이슈 템플릿
 - [Feature](https://github.com/connect-foundation/2019-08/wiki/Feature)
 	- 백로그 피쳐를 이슈에 올릴때 사용하는 이슈 템플릿
+
+---
+### 코딩 컨벤션
 
 ---
 ### 서비스 wiki
