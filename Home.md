@@ -1,3 +1,5 @@
+### [Ground Rule](https://github.com/connect-foundation/2019-08/wiki/Ground-Rule)
+
 ### 기능 목록
 - [기능목록 버전 1.0](https://docs.google.com/spreadsheets/d/1FOm_c8hu4UsQ0PBivHLGJ0RDph8gZalLxWsoeGy2uz8/edit?usp=sharing)
 
