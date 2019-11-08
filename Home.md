@@ -1,9 +1,14 @@
 ### [Ground Rule](https://github.com/connect-foundation/2019-08/wiki/Ground-Rule)
 
-### 기능 목록
-- [기능목록 버전 1.0](https://docs.google.com/spreadsheets/d/1FOm_c8hu4UsQ0PBivHLGJ0RDph8gZalLxWsoeGy2uz8/edit?usp=sharing)
+### [GitHub 사용규칙]
 
-### Issue Template
+#### Branch 전략
+
+#### PR 규칙
+
+#### Commit 규칙
+
+#### Issue Template document
 
 - [Bug Report](https://github.com/connect-foundation/2019-08/wiki/Bug-Report-template)
 	- 버그발생시 사용하는 이슈 템플릿
@@ -13,7 +18,13 @@
 	- 도움이 필요하거나 질문이 있을 때 사용하는 이슈 템플릿
 - [Feature](https://github.com/connect-foundation/2019-08/wiki/Feature)
 	- 백로그 피쳐를 이슈에 올릴때 사용하는 이슈 템플릿
+
+
 ### 서비스 wiki
+### 기능 목록
+- [기능목록 버전 1.0](https://docs.google.com/spreadsheets/d/1FOm_c8hu4UsQ0PBivHLGJ0RDph8gZalLxWsoeGy2uz8/edit?usp=sharing)
+
+
 
 ### 데일리 스크럼
 - [11월 5일](https://github.com/connect-foundation/2019-08/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#11%EC%9B%94-5%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
