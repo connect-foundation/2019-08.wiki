@@ -7,7 +7,7 @@
 
 #### PR 규칙
 
-#### Commit 규칙
+#### [Commit 규칙](https://github.com/connect-foundation/2019-08/wiki/Commit-%EA%B7%9C%EC%B9%99)
 
 #### Issue Template document
 
