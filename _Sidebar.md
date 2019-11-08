@@ -1,3 +1,3 @@
 - [Home](https://github.com/connect-foundation/2019-08/wiki)
-	- Ground Rule
+	- [Ground Rule](https://github.com/connect-foundation/2019-08/wiki/Ground-Rule)
 	- Github 사용규칙
