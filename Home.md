@@ -19,19 +19,22 @@
 - [Feature](https://github.com/connect-foundation/2019-08/wiki/Feature)
 	- 백로그 피쳐를 이슈에 올릴때 사용하는 이슈 템플릿
 
-
+---
 ### 서비스 wiki
+
+---
 ### 기능 목록
 - [기능목록 버전 1.0](https://docs.google.com/spreadsheets/d/1FOm_c8hu4UsQ0PBivHLGJ0RDph8gZalLxWsoeGy2uz8/edit?usp=sharing)
 
 
-
+---
 ### 데일리 스크럼
 - [11월 5일](https://github.com/connect-foundation/2019-08/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#11%EC%9B%94-5%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [11월 6일](https://github.com/connect-foundation/2019-08/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#11%EC%9B%94-6%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [11월 7일](https://github.com/connect-foundation/2019-08/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#11%EC%9B%94-7%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [11월 8일](https://github.com/connect-foundation/2019-08/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#11%EC%9B%94-7%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
+---
 ### 토의 & 토론
 
 - [테스트 툴](https://github.com/connect-foundation/2019-08/wiki/%ED%86%A0%EC%9D%98%EC%99%80-%ED%86%A0%EB%A1%A0%EA%B3%BC-%ED%9D%AC%EC%9D%98#%ED%85%8C%EC%8A%A4%ED%8A%B8-%ED%88%B4%EC%97%90-%EB%8C%80%ED%95%9C-%ED%86%A0%EB%A1%A0)
@@ -52,4 +55,5 @@
 
 - [기능기획과 화면기획중 무엇을 먼저 시도해야할지](https://github.com/connect-foundation/2019-08/wiki/%ED%86%A0%EC%9D%98%EC%99%80-%ED%86%A0%EB%A1%A0%EA%B3%BC-%ED%9D%AC%EC%9D%98#%EA%B8%B0%EB%8A%A5-%EA%B8%B0%ED%9A%8D%EC%84%9C-%ED%99%94%EB%A9%B4%EA%B8%B0%ED%9A%8D%EC%84%9C-%EB%AC%B4%EC%97%87%EC%9D%84-%EB%A8%BC%EC%A0%80%ED%95%B4%EC%95%BC%ED%95%A0%EA%B9%8C)
 
+---
 ### 학습이 필요한 부분
