@@ -24,7 +24,7 @@
 - 코드리뷰는 적어도 한 사람이 approve 했을 경우에만 merge 
 	- 머지 커밋을 남긴다. ex) merged by @gg And reviewed by @raccoonback
 ### Commit 규칙
-### 제목
+#### 제목
 ```포멧 : {prefix}: {변경 내용}```
 - prefix
 	- 기능 추가 : feat:
@@ -33,10 +33,24 @@
 	- 잡다한 일 : chore
 	- 리팩토링 : refactor:
 	- 파일추가 : add:
-### 본문
+#### 본문
 ```포멧 : {prefix}: {내용}```
 - prefix
 	- 이유 : why:
-### [프로젝트 규칙](https://github.com/connect-foundation/2019-08/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B7%9C%EC%B9%99)
-### [Issue Template document](https://github.com/connect-foundation/2019-08/wiki/Issue-template-document)
+
+### 프로젝트 규칙
+- projects / milestone
+	- 실제 개발해야할 피쳐들을 projects 에 이슈로 올린다.
+	- 매주 Iteration 을 정해서 작업해야할 목표 작업량을 산출하여 개발한다.
+	- 개발자 지정
+- 배포 전략
+	- CI 도구 : Github Actions
+	- master 브랜치 
+		- 코드 스타일 분석, 테스트, 빌드 진행한다.
+		- 브랜치에 merge 될 때마다, master server에 배포한다.
+	- develop 브랜치  
+		- 코드 스타일 분석, 테스트, 빌드 진행한다.
+		- 12:00 자정에만 dev-server 에 배포한다.
+
+### Issue Template document
 
