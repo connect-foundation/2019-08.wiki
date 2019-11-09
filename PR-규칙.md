@@ -1,0 +1,3 @@
+- #### PR template을 이용한다.
+- #### 코드리뷰는 적어도 한 사람이 approve 했을 경우에만 merge 
+	- #### 머지 커밋을 남긴다. ex) merged by @gg And reviewed by @raccoonback
