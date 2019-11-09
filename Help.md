@@ -1,4 +1,9 @@
-# 제목에 [HELP]라 달아주시고 라벨은 질문의 경우 question 도움요청의 경우 help wanted를 달아주세요.
+###### [편집기록]
+|날짜|내용|버전|작성자|
+|---|---|---|---|
+|2019-11-05|custom issue template 작성|0.5|김기표|
+---
+## 제목에 [HELP]라 달아주시고 라벨은 질문의 경우 question 도움요청의 경우 help wanted를 달아주세요.
 **About Issue(s)**
 
 **Code and(or) Your Effort**
