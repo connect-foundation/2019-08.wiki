@@ -1,3 +1,8 @@
+###### [편집기록]
+|날짜|내용|버전|작성자|
+|---|---|---|---|
+|2019-11-09|파일을 분리함|0.5|김기표|
+---
 - #### [Bug Report](https://github.com/connect-foundation/2019-08/wiki/Bug-Report-template)
 	- ##### 버그발생시 사용하는 이슈 템플릿
 - #### [Feature Request](https://github.com/connect-foundation/2019-08/wiki/Feature-Request)
