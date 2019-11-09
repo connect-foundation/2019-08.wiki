@@ -1,10 +1,5 @@
 - #### [Branch 전략](https://github.com/connect-foundation/2019-08/wiki/Branch-%EC%A0%84%EB%9E%B5)
-
 - #### PR 규칙
-	- PR template을 이용한다.
-	- 코드리뷰는 적어도 한 사람이 approve 했을 경우에만 merge 
-		- 머지 커밋을 남긴다. ex) merged by @gg And reviewed by @raccoonback
-
 
 - #### [Commit 규칙](https://github.com/connect-foundation/2019-08/wiki/Commit-%EA%B7%9C%EC%B9%99)
 
