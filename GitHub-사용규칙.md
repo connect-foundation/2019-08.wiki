@@ -1,25 +1,8 @@
 - #### [Branch 전략](https://github.com/connect-foundation/2019-08/wiki/Branch-%EC%A0%84%EB%9E%B5)
-- #### PR 규칙
-
-- #### [Commit 규칙](https://github.com/connect-foundation/2019-08/wiki/Commit-%EA%B7%9C%EC%B9%99)
-
+- #### [PR 규칙](https://github.com/connect-foundation/2019-08/wiki/PR-%EA%B7%9C%EC%B9%99)
+- #### [Commit 규칙](https://github.com/connect-foundation/2019-08/wiki/Commit-%EA%B7%9C%EC%B9%99)\
 - #### 프로젝트 규칙
-	- projects / milestone
-		- 실제 개발해야할 피쳐들을 projects 에 이슈로 올린다.
-		- 매주 Iteration 을 정해서 작업해야할 목표 작업량을 산출하여 개발한다.
-		- 개발자 지정
-
-	- 배포 전략
-		- CI 도구 : Github Actions
-		- master 브랜치 
-			- 코드 스타일 분석, 테스트, 빌드 진행한다.
-			- 브랜치에 merge 될 때마다, master server에 배포한다.
-		- develop 브랜치  
-			- 코드 스타일 분석, 테스트, 빌드 진행한다.
-			- 12:00 자정에만 dev-server 에 배포한다.
-
 - #### Issue Template document
-
 	- [Bug Report](https://github.com/connect-foundation/2019-08/wiki/Bug-Report-template)
 		- 버그발생시 사용하는 이슈 템플릿
 	- [Feature Request](https://github.com/connect-foundation/2019-08/wiki/Feature-Request)
