@@ -1,3 +1,8 @@
+###### [편집기록]
+|날짜|내용|버전|작성자|
+|---|---|---|---|
+|2019-11-09|Home에 있던 링크들을 이 곳으로 옮김|1.0|김기표|
+---
 - #### [Branch 전략](https://github.com/connect-foundation/2019-08/wiki/Branch-%EC%A0%84%EB%9E%B5)
 - #### [PR 규칙](https://github.com/connect-foundation/2019-08/wiki/PR-%EA%B7%9C%EC%B9%99)
 - #### [Commit 규칙](https://github.com/connect-foundation/2019-08/wiki/Commit-%EA%B7%9C%EC%B9%99)
