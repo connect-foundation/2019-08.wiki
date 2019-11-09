@@ -23,7 +23,20 @@
 - PR template을 이용한다.
 - 코드리뷰는 적어도 한 사람이 approve 했을 경우에만 merge 
 	- 머지 커밋을 남긴다. ex) merged by @gg And reviewed by @raccoonback
-### [Commit 규칙](https://github.com/connect-foundation/2019-08/wiki/Commit-%EA%B7%9C%EC%B9%99)
+### Commit 규칙
+### 제목
+```포멧 : {prefix}: {변경 내용}```
+- prefix
+	- 기능 추가 : feat:
+	- 인터페이스 추가 : ui:
+	- 오류 수정 : fix:
+	- 잡다한 일 : chore
+	- 리팩토링 : refactor:
+	- 파일추가 : add:
+### 본문
+```포멧 : {prefix}: {내용}```
+- prefix
+	- 이유 : why:
 ### [프로젝트 규칙](https://github.com/connect-foundation/2019-08/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B7%9C%EC%B9%99)
 ### [Issue Template document](https://github.com/connect-foundation/2019-08/wiki/Issue-template-document)
 
