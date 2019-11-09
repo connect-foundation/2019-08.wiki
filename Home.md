@@ -10,7 +10,7 @@ ___
 ---
 ### 기능 목록
 - [기능목록 버전 1.0](https://docs.google.com/spreadsheets/d/1FOm_c8hu4UsQ0PBivHLGJ0RDph8gZalLxWsoeGy2uz8/edit?usp=sharing)
-
+- [화면 기획서 버전 1.0](https://docs.google.com/presentation/d/1-N4iGPsSYlKoE9cVamKV7HRcTKvDt5Ma1h-8sUy_gvI/edit?usp=sharing)
 
 ---
 ### 데일리 스크럼
