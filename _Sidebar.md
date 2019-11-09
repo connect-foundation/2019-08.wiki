@@ -1,3 +1,3 @@
-- [Home](https://github.com/connect-foundation/2019-08/wiki)
+- :house: [Home](https://github.com/connect-foundation/2019-08/wiki)
 	- :ledger: [Ground Rule](https://github.com/connect-foundation/2019-08/wiki/Ground-Rule)
 	- :scroll: [Github 사용규칙](https://github.com/connect-foundation/2019-08/wiki/GitHub-%EC%82%AC%EC%9A%A9%EA%B7%9C%EC%B9%99)
