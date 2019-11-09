@@ -19,7 +19,10 @@
 - fix/기능이름 브랜치 : 기능 오류를 수정하는 브랜치, 피쳐중심의 기능 오류를 해결하는 브랜치로 PR은 develop 브랜치로 날린다.
 - refactor/기능이름 브랜치 : 오탈자나 코드의 최적화와 같은 수정을 위한 브랜치이다. PR은 develop 브랜치로 날린다.
 
-### [PR 규칙](https://github.com/connect-foundation/2019-08/wiki/PR-%EA%B7%9C%EC%B9%99)
+### PR 규칙
+- PR template을 이용한다.
+- 코드리뷰는 적어도 한 사람이 approve 했을 경우에만 merge 
+	- 머지 커밋을 남긴다. ex) merged by @gg And reviewed by @raccoonback
 ### [Commit 규칙](https://github.com/connect-foundation/2019-08/wiki/Commit-%EA%B7%9C%EC%B9%99)
 ### [프로젝트 규칙](https://github.com/connect-foundation/2019-08/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B7%9C%EC%B9%99)
 ### [Issue Template document](https://github.com/connect-foundation/2019-08/wiki/Issue-template-document)
