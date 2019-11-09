@@ -19,11 +19,11 @@
 - fix/기능이름 브랜치 : 기능 오류를 수정하는 브랜치, 피쳐중심의 기능 오류를 해결하는 브랜치로 PR은 develop 브랜치로 날린다.
 - refactor/기능이름 브랜치 : 오탈자나 코드의 최적화와 같은 수정을 위한 브랜치이다. PR은 develop 브랜치로 날린다.
 
-### PR 규칙
+### :star: PR 규칙
 - PR template을 이용한다.
 - 코드리뷰는 적어도 한 사람이 approve 했을 경우에만 merge 
 	- 머지 커밋을 남긴다. ex) merged by @gg And reviewed by @raccoonback
-### Commit 규칙
+### :star: Commit 규칙
 #### 제목
 ```포멧 : {prefix}: {변경 내용}```
 - prefix
@@ -38,7 +38,7 @@
 - prefix
 	- 이유 : why:
 
-### 프로젝트 규칙
+### :star: 프로젝트 규칙
 - projects / milestone
 	- 실제 개발해야할 피쳐들을 projects 에 이슈로 올린다.
 	- 매주 Iteration 을 정해서 작업해야할 목표 작업량을 산출하여 개발한다.
@@ -52,7 +52,7 @@
 		- 코드 스타일 분석, 테스트, 빌드 진행한다.
 		- 12:00 자정에만 dev-server 에 배포한다.
 
-### Issue Template document
+### :star: Issue Template document
 - [Bug Report](https://github.com/connect-foundation/2019-08/wiki/Bug-Report-template)
 	- 버그발생시 사용하는 이슈 템플릿
 - [Feature Request](https://github.com/connect-foundation/2019-08/wiki/Feature-Request)
