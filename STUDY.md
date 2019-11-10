@@ -19,6 +19,8 @@
 
 - [프리티어,린트, 타입스크립트를 위한 자기 설정법](https://dev.to/benweiser/how-to-set-up-eslint-typescript-prettier-with-create-react-app-3675)
 
+- [기본 eslint에 대한 설명](https://www.zerocho.com/category/JavaScript/post/583231719a87ec001834a0f2)
+
 ### Jenkins
 
 ### Jest
