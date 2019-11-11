@@ -23,6 +23,8 @@
 
 - [일단 따라만 한다면 eslint를 설정할 수 있다!](https://noooop.tistory.com/entry/VS-Code%EC%97%90%EC%84%9C-ESLint-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0-1-%EA%B8%B0%EB%B3%B8-%EC%84%A4%EC%A0%95)
 
+- [eslint와 prettier를 CRA(create-react-app)에 끼얹기](https://velopert.com/3671)
+
 ### Jenkins
 
 ### Jest
