@@ -27,6 +27,8 @@
 
 - [eslint와 prettier를 같이 쓰면 좋은 이유 + eslint와 prettier를 함께 사용하기 위한 설정](https://www.robinwieruch.de/prettier-eslint)
 
+- [prettier 공식 문서 - eslint와 결합하기](https://prettier.io/docs/en/integrating-with-linters.html)
+
 ### Jenkins
 
 ### Jest
