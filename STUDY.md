@@ -54,3 +54,9 @@
 - [메신저 어플을 개발시 고려해야할 점](https://blog.sendbird.com/ko/%EC%9E%90%EC%B2%B4-or-%EC%99%B8%EC%A3%BC%EA%B0%9C%EB%B0%9C-%EC%B9%B4%ED%86%A1%EA%B3%BC-%EA%B0%99%EC%9D%80-%EB%A9%94%EC%8B%A0%EC%A0%80-%EC%96%B4%ED%94%8C%EC%9D%84-%EA%B0%9C%EB%B0%9C%ED%95%98%EA%B8%B0)
 - SSE(Server Sent Event)
 - [앱 푸시를 위한 서비스워커](http://blog.naver.com/PostView.nhn?blogId=gusrn1423&logNo=221110242561&parentCategoryNo=&categoryNo=50&viewDate=&isShowPopularPosts=true&from=search)
+
+### 회고
+
+- [좋은 회고란...](http://egloos.zum.com/agile/v/5829827)
+
+- [회고 방법론](https://github.com/JaeYeopHan/tip-archive/issues/8)
