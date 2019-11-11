@@ -25,6 +25,8 @@
 
 - [eslint와 prettier를 CRA(create-react-app)에 끼얹기](https://velopert.com/3671)
 
+- [eslint와 prettier를 같이 쓰면 좋은 이유 + eslint와 prettier를 함께 사용하기 위한 설정](https://www.robinwieruch.de/prettier-eslint)
+
 ### Jenkins
 
 ### Jest
