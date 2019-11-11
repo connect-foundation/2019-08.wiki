@@ -7,6 +7,7 @@
 |2019-11-11|git flow 항목 추가|1.1|이상원|
 ---
 ## 공부한 내용 그리고 대분류와 관련된 자료들을 공유하는 곳
+
 ### Typescript
 - [타입스크립트 기초](https://velog.io/@velopert/typescript-basics)
 
