@@ -4,6 +4,7 @@
 |날짜|내용|버전|작성자|
 |---|---|---|---|
 |2019-11-04|기본 포맷 정리|1.0|김기표|
+|2019-11-11|git flow 항목 추가|1.1|이상원|
 ---
 ## 공부한 내용 그리고 대분류와 관련된 자료들을 공유하는 곳
 ### Typescript
@@ -14,6 +15,12 @@
 ### React Hooks
 
 ### git tag
+
+### git flow
+
+- [git flow 개괄](https://danielkummer.github.io/git-flow-cheatsheet/index.ko_KR.html)
+
+- [우아한 형제들에선 git flow을 이렇게 활용했다!](http://woowabros.github.io/experience/2017/10/30/baemin-mobile-git-branch-strategy.html)
 
 ### ES Lint
 
