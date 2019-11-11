@@ -3,3 +3,4 @@
 #### ㄴ :scroll: [Github 사용규칙](https://github.com/connect-foundation/2019-08/wiki/GitHub-%EC%82%AC%EC%9A%A9%EA%B7%9C%EC%B9%99)
 #### ㄴ :computer: [코딩 컨벤션](https://github.com/connect-foundation/2019-08/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
 #### ㄴ :pencil2: [STUDY](https://github.com/connect-foundation/2019-08/wiki/STUDY)
+#### ㄴ 🤔 [주간회고]()
