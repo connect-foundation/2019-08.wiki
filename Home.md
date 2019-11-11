@@ -14,11 +14,15 @@ ___
 
 ---
 ### 데일리 스크럼
+
+#### Week 1
 - [11월 5일](https://github.com/connect-foundation/2019-08/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#11%EC%9B%94-5%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [11월 6일](https://github.com/connect-foundation/2019-08/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#11%EC%9B%94-6%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [11월 7일](https://github.com/connect-foundation/2019-08/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#11%EC%9B%94-7%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [11월 8일](https://github.com/connect-foundation/2019-08/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#11%EC%9B%94-8%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
+#### Week 2
+- [11월 11일](https://github.com/connect-foundation/2019-08/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#11%EC%9B%94-11%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 ---
 ### 토의 & 토론
 
