@@ -14,6 +14,10 @@ ___
 
 기본적으로 클린 아키텍쳐를 따라서 서버 와 클라이언트 모두 MVC와 같은 패턴을 가진다. 서버는 말 그대로 MVC가 따로 존재하고, 클라이언트는 서비스라는 게이트웨이 프레젠테이션이라는 ui 레포지토리라는 모델(엑티브 레코드와 비슷한 구조)가 존재한다. 레포지토리는 클라이언트에 작성되는 fetch 함수들과 storage, contest api의 데이터들을 목적별로 저장하여 서비스에게 모델에서 필요한 데이터들을 던져 주고 서비스는 게이트웨이로써 ui에 repo의 특정 데이터들을 넘겨준다.  
 
+#### 기술공유자료
+- week1
+
+
 ---
 ### 기능 목록
 - [기능목록 버전 1.0](https://docs.google.com/spreadsheets/d/1FOm_c8hu4UsQ0PBivHLGJ0RDph8gZalLxWsoeGy2uz8/edit?usp=sharing)
