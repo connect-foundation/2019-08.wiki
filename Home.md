@@ -4,6 +4,7 @@
 |2019-11-04|기본 포맷 정리|0.5|김기표|
 |2019-11-09|정리|1.0|김기표|
 |2019-11-15|기술공유자료 추가|1.1|이상원|
+|2019-11-19|데일리 스크럼 링크 추가|1.2|고승빈|
 
 ___
 ### 서비스 wiki
@@ -36,6 +37,13 @@ ___
 - [11월 11일](https://github.com/connect-foundation/2019-08/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#11%EC%9B%94-11%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [11월 12일](https://github.com/connect-foundation/2019-08/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#11%EC%9B%94-12%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [11월 13일](https://github.com/connect-foundation/2019-08/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#11%EC%9B%94-13%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [11월 14일](https://github.com/connect-foundation/2019-08/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#11%EC%9B%94-14%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [11월 15일](https://github.com/connect-foundation/2019-08/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#11%EC%9B%94-15%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+
+#### Week 3
+- [11월 18일](https://github.com/connect-foundation/2019-08/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#11%EC%9B%94-18%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [11월 19일](https://github.com/connect-foundation/2019-08/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#11%EC%9B%94-19%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+
 ---
 ### 토의 & 토론
 
