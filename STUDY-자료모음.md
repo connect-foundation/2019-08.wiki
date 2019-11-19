@@ -37,7 +37,7 @@
 
 - [prettier 공식 문서 - eslint와 결합하기](https://prettier.io/docs/en/integrating-with-linters.html)
 
-### Jenkins
+### Github Actions
 
 ### Jest
 
@@ -48,6 +48,8 @@
 - [웹 소켓이 등장하게 된 역사적 배경](https://medium.com/@chullino/http%EC%97%90%EC%84%9C%EB%B6%80%ED%84%B0-websocket%EA%B9%8C%EC%A7%80-94df91988788)
 
 - [간단한 websocket과 socket.io의 차이](https://d2.naver.com/helloworld/1336)
+
+- [soket.io docs](https://socket.io/docs/)
 
 ### 메신저 개발시
 
