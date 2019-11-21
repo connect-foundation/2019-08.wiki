@@ -43,6 +43,7 @@ ___
 #### Week 3
 - [11월 18일](https://github.com/connect-foundation/2019-08/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#11%EC%9B%94-18%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [11월 19일](https://github.com/connect-foundation/2019-08/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#11%EC%9B%94-19%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [11월 20일](https://github.com/connect-foundation/2019-08/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#11%EC%9B%94-20%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 ---
 ### 토의 & 토론
