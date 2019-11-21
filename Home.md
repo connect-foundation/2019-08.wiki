@@ -18,7 +18,7 @@ ___
 
 #### 기술공유자료
 - [week1](https://github.com/connect-foundation/2019-08/files/3849868/8.-.pdf)
-- [week2](https://user-images.githubusercontent.com/16451031/69337793-16360e80-0ca5-11ea-9522-12f120de6802.png)
+- [week2](https://github.com/connect-foundation/2019-08/files/3874616/default.pdf)
 
 
 ---
