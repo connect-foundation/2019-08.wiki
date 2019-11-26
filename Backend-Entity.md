@@ -1,4 +1,4 @@
-### Table
+### Entity
 
 #### User : Snug를 사용하는 사용자
 
