@@ -29,7 +29,7 @@
 |필드명|타입|allow null|
 |---|---|---|
 |id|number|X|
-|title|string|X|
+|name|string|X|
 |thumbnail|string|O|
 |description|string|O|
 |createdAt|Date|X|
