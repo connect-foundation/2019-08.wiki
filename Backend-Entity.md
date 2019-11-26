@@ -4,58 +4,55 @@
 
 |필드명|타입|allow null|
 |---|---|---|
-|id|int|X|
-|email|varchar(45)|X|
-|password|varchar(45)|X|
-|createdAt|datetime|X|
-|updatedAt|datetime|X|
-|deletedAt|datetime|O|
+|id|number|X|
+|email|string|X|
+|password|string|X|
+|createdAt|date|X|
+|updatedAt|date|X|
+
 
 #### Profile : Snug 속 사용자를 나타내는 프로필
 
 |필드명|타입|allow null|
 |---|---|---|
-|id|int|X|
-|name|varchar(45)|X|
-|status|varchar(45)|X|
-|thumbnail|varchar(45)|O|
-|description|varchar(45)|O|
-|role|varchar(45)|X|
-|createdAt|datetime|X|
-|updatedAt|datetime|X|
-|deletedAt|datetime|O|
+|id|number|X|
+|name|string|X|
+|status|string|X|
+|thumbnail|string|O|
+|description|string|O|
+|role|enum(admin, member)|X|
+|createdAt|date|X|
+|updatedAt|date|X|
 
 #### Snug : Snug를 나타내는 Entity
 
 |필드명|타입|allow null|
 |---|---|---|
-|id|int|X|
-|name|varchar(45)|X|
-|thumbnail|varchar(45)|O|
-|description|varchar(45)|O|
-|createdAt|datetime|X|
-|updatedAt|datetime|X|
-|deletedAt|datetime|O|
+|id|number|X|
+|name|string|X|
+|thumbnail|string|O|
+|description|string|O|
+|createdAt|Date|X|
+|updatedAt|Date|X|
 
 #### Room : Room를 나타내는 Entity
 
+|필드명|타입|allow null|auto increment|
+|---|---|---|---|
+|id|number|X|O|
+|title|string|X|X|
+|description|string|O|X|
+|isPrivate|boolean|X|X|
+|isChannel|boolean|X|X|
+|createdAt|Date|X|X|
+|updatedAt|Date|X|X|
+
+#### Post : Post를 나타내는 Entity
+
 |필드명|타입|allow null|
 |---|---|---|
-|id|int|X|
-|description|varchar(45)|O|
-|isPrivate|tinyint(1)|X|
-|isChannel|tinyint(1)|X|
-|createdAt|datetime|X|
-|updatedAt|datetime|X|
-|deletedAt|datetime|O|
-
-#### Post : Room를 나타내는 Entity
-
-|필드명|타입|allow null|
-|---|---|---|
-|id|int|X|
-|contents|varchar(45)|O|
-|imgSrc|varchar(45)|O|
-|createdAt|datetime|X|
-|updatedAt|datetime|X|
-|deletedAt|datetime|O|
+|id|number|X|
+|contents|string|O|
+|imgSrc|string|O|
+|createdAt|Date|X|
+|updatedAt|Date|X|
