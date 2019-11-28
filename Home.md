@@ -67,3 +67,5 @@ ___
 - [인증방식 결정](https://github.com/connect-foundation/2019-08/wiki/%ED%86%A0%EC%9D%98%EC%99%80-%ED%86%A0%EB%A1%A0%EA%B3%BC-%ED%9D%AC%EC%9D%98#%EC%9D%B8%EC%A6%9D%EB%B0%A9%EC%8B%9D%EC%97%90-%EB%8C%80%ED%95%B4%EC%84%9C-%EC%96%B4%EB%96%BB%EA%B2%8C-%ED%95%98%EB%8A%94-%EA%B2%8C-%EC%A2%8B%EC%9D%84%EA%B9%8C)
 
 - [기능기획과 화면기획중 무엇을 먼저 시도해야할지](https://github.com/connect-foundation/2019-08/wiki/%ED%86%A0%EC%9D%98%EC%99%80-%ED%86%A0%EB%A1%A0%EA%B3%BC-%ED%9D%AC%EC%9D%98#%EA%B8%B0%EB%8A%A5-%EA%B8%B0%ED%9A%8D%EC%84%9C-%ED%99%94%EB%A9%B4%EA%B8%B0%ED%9A%8D%EC%84%9C-%EB%AC%B4%EC%97%87%EC%9D%84-%EB%A8%BC%EC%A0%80%ED%95%B4%EC%95%BC%ED%95%A0%EA%B9%8C)
+
+- [서버구조 바꾸기](https://github.com/connect-foundation/2019-08/wiki/%ED%86%A0%EC%9D%98%EC%99%80-%ED%86%A0%EB%A1%A0%EA%B3%BC-%ED%9D%AC%EC%9D%98#11%EC%9B%94-26%EC%9D%BC)
