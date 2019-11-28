@@ -8,4 +8,4 @@
 
 |event 이름|설명|link| 
 |---|---|---|
-|'join'| 채널에 들어간다. | [link](https://github.com/connect-foundation/2019-08/issues/30) |
+|'newPost'| 채널에 생성된 메세지를 연결된 socket 들에게 event를 보낸다. | [link](https://github.com/connect-foundation/2019-08/issues/30) |
