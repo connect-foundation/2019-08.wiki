@@ -17,6 +17,7 @@
 |/api/posts/| POST | 메시지[포스트] 생성 | [link](https://github.com/connect-foundation/2019-08/issues/37)
 |/api/user/auth|POST|로그인|[link]()|
 |/api/user|GET|유저정보|[link]()|
+|/api/users|POST|유저 생성|[link](https://github.com/connect-foundation/2019-08/issues/98)|
 
 
 * 개발 api 목록
