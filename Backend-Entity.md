@@ -2,6 +2,7 @@
 |날짜|내용|버전|작성자|
 |---|---|---|---|
 |2019-11-25|기본 포맷 정리|0.5|이상원|
+|2019-12-03|user entity에 name 추가|0.6|이상원|
 
 ### Entity
 
@@ -11,6 +12,7 @@
 |---|---|---|
 |id|number|X|
 |email|string|X|
+|name|string|X|
 |password|string|X|
 |createdAt|date|X|
 |updatedAt|date|X|
