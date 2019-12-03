@@ -18,6 +18,7 @@
 |/api/user/auth|POST|로그인|[link]()|
 |/api/user|GET|유저정보|[link]()|
 |/api/users|POST|유저 생성|[link](https://github.com/connect-foundation/2019-08/issues/98)|
+|/api/users/email/:email|email 존재 여부 확인|[link](https://github.com/connect-foundation/2019-08/issues/99)|
 
 
 * 개발 api 목록
