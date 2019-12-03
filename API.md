@@ -16,8 +16,6 @@
 |/message/:snugId/:roomName| GET | 특정 채널 속 메시지 조회 | [link](https://github.com/connect-foundation/2019-08/issues/36)
 |/api/posts/| POST | 메시지[포스트] 생성 | [link](https://github.com/connect-foundation/2019-08/issues/37)
 |/api/auth/login|POST|로그인|[link]()|
-|/api/auth/user/:jwt|GET|유저정보|[link]()|
-|/api/auth/logout/:jwt|Delete|유저정보|[link]()|
 |/api/users|POST|유저 생성|[link](https://github.com/connect-foundation/2019-08/issues/98)|
 |/api/users/email/:email|GET|email 존재 여부 확인|[link](https://github.com/connect-foundation/2019-08/issues/99)|
 
