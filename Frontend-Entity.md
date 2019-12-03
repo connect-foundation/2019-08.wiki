@@ -31,4 +31,14 @@
 |name|string?|
 |thumbnail|string?|
 
+### User
+
+|필드명|타입|
+|---|---|
+|id|number?|
+|email|string?|
+|name|string?|
+|password|string?|
+
+
 
