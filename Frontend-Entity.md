@@ -41,5 +41,13 @@
 |name|string?|
 |password|string?|
 
+### Snug
+|---|---|
+|id|number?|
+|name|string?|
+|thumbnail|string?|
+|description|string?|
+|createdAt|string?|
+|updatedAt|string?|
 
 
