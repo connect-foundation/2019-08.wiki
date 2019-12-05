@@ -42,6 +42,8 @@
 |password|string?|
 
 ### Snug
+
+|필드명|타입|
 |---|---|
 |id|number?|
 |name|string?|
