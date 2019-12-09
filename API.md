@@ -18,7 +18,8 @@
 |/api/auth/login|POST|로그인|[link]()|
 |/api/users|POST|유저 생성|[link](https://github.com/connect-foundation/2019-08/issues/98)|
 |/api/users/email/:email|GET|email 존재 여부 확인|[link](https://github.com/connect-foundation/2019-08/issues/99)|
-
+|/api/invite/${ticket}|POST|초대된 snug에 수락 혹은 거절 전송|[link](https://github.com/connect-foundation/2019-08/issues/147)|
+|/api/users/${email}/email|GET|user email 기반 초대된 snug 목록 조회|[link](https://github.com/connect-foundation/2019-08/issues/146)|
 
 * 개발 api 목록
 
