@@ -3,6 +3,7 @@
 |---|---|---|---|
 |2019-11-25|기본 포맷 정리|0.5|이상원|
 |2019-12-02|User Entity 추가|1.0|이상원|
+|2019-12-09|Invite Entity 추가|1.1|이상원|
 
 ### Frontend Entity
 
@@ -51,5 +52,15 @@
 |description|string?|
 |createdAt|string?|
 |updatedAt|string?|
+
+### Invite
+
+|필드명|타입|
+|---|---|
+|id|number?|
+|email|string?|
+|snug|string?|
+|link|string?|
+|createdAt|Date?|
 
 
