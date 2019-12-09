@@ -4,10 +4,10 @@
 |날짜|내용|버전|작성자|
 |---|---|---|---|
 |2019-11-25|기본 포맷 정리|0.5|이상원|
-|2019-11-26|개발 api 목록 추가|1.0|김경래|
+|2019-11-26|개발 예정 api 목록 추가|1.0|김경래|
+|2019-12-09|API 목록 추가|1.1|이상원|
 
-
-* 현재 개발 중인 api
+* 개발 api 
 
 |url 주소|구분|설명|link| 
 |---|---|---|---|
@@ -21,7 +21,7 @@
 |/api/invite/${ticket}|POST|초대된 snug에 수락 혹은 거절 전송|[link](https://github.com/connect-foundation/2019-08/issues/147)|
 |/api/users/${email}/email|GET|user email 기반 초대된 snug 목록 조회|[link](https://github.com/connect-foundation/2019-08/issues/146)|
 
-* 개발 api 목록
+* 개발 예정 api 목록
 
 | method | 주소 | body/query | code | 결과 |  설명 |
 |:----------:|:-----:|:-------:|:------:|:------:|:-------:|
