@@ -32,6 +32,18 @@
 |id|number?|
 |name|string?|
 |thumbnail|string?|
+|status|string?|
+|role|Role?|
+|description|string?|
+|phoneNumber|string?|
+
+** Role 참고 **
+```=javascript
+enum Role{
+    "admin"= "admin";
+    "participant"="participant";
+}
+```
 
 ### User
 
