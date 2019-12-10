@@ -13,24 +13,24 @@
 ### Server To Client
 |event 이름|설명|link| 
 |---|---|---|
-|'tellInvitation'| User ID 기준으로 초대 정보를 전달한다. | [link](https://github.com/connect-foundation/2019-08/issues/30) |
+| `tellInvitation` | User ID 기준으로 초대 정보를 전달한다. | [link](https://github.com/connect-foundation/2019-08/issues/30) |
 
 ### Client To Server
 |event 이름|설명|link| 
 |---|---|---|
-|'connection'| 서버와 연결 | - |
-|'disconnection'| 연결 종료시, Room(소켓)에서 User ID 대한 Connection을 제거한다. | - |
-|'login'| User ID 기반으로 Room(소켓)을 생성한다. | - |
+|`connection` | 서버와 연결 | - |
+|`disconnection` | 연결 종료시, Room(소켓)에서 User ID 대한 Connection을 제거한다. | - |
+|`login`| User ID 기반으로 Room(소켓)을 생성한다. | - |
 
 ## `Snug` Namespace
 
 ### Server To Client
 |event 이름|설명|link| 
 |---|---|---|
-|'newPost'| 채널에 생성된 메세지를 연결된 socket 들에게 event를 보낸다. | [link](https://github.com/connect-foundation/2019-08/issues/30) |
+|`newPost`| 채널에 생성된 메세지를 연결된 socket 들에게 event를 보낸다. | [link](https://github.com/connect-foundation/2019-08/issues/30) |
 
 ### Client To Server
 |event 이름|설명|link| 
 |---|---|---|
-|'connection'| 서버와 연결시, Profile ID 가 가입한 Room(Entity) 를 모두 조회하여 가입(Join)한다. | - |
-|'disconnection'| Profile ID 가 가입한 Room(소켓)에서 제거한다. | - |
+|`connection`| 서버와 연결시, Profile ID 가 가입한 Room(Entity) 를 모두 조회하여 가입(Join)한다. | - |
+|`disconnection`| Profile ID 가 가입한 Room(소켓)에서 제거한다. | - |
