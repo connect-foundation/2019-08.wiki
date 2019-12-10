@@ -29,6 +29,7 @@
 |/api/users/:email/email|GET|user email 기반 초대된 snug 목록 조회|[link](https://github.com/connect-foundation/2019-08/issues/146)|
 |/api/snug/:snugId/invite|POST| 입력받은 이메일 주소 리스트 기반으로 초대 이메일, 알림 전송 |[link](https://github.com/connect-foundation/2019-08/issues/104)|
 |/api/invite/:ticket|POST|초대된 snug에 수락 혹은 거절 전송|[link](https://github.com/connect-foundation/2019-08/issues/147)|
+|/api/auth/snugs/:snugId/profiles|GET|프로필 토큰 요청|[link](https://github.com/connect-foundation/2019-08/issues/142)|
 
 ### 개발 예정 api 목록
 
