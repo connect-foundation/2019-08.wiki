@@ -26,7 +26,7 @@
 |contents|string?|
 |profile|Profile?|
 
-### Profile
+#### Profile
 
 |필드명|타입|
 |---|---|
@@ -38,7 +38,7 @@
 |description|string?|
 |phoneNumber|string?|
 
-** Role 참고 **
+*** Role 참고 ***
 ```=javascript
 enum Role{
     "admin"= "admin";
@@ -46,7 +46,7 @@ enum Role{
 }
 ```
 
-### User
+#### User
 
 |필드명|타입|
 |---|---|
@@ -55,7 +55,7 @@ enum Role{
 |name|string?|
 |password|string?|
 
-### Snug
+#### Snug
 
 |필드명|타입|
 |---|---|
@@ -66,7 +66,7 @@ enum Role{
 |createdAt|string?|
 |updatedAt|string?|
 
-### Invite
+#### Invite
 
 |필드명|타입|
 |---|---|
