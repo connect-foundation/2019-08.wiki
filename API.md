@@ -6,8 +6,16 @@
 |2019-11-25|기본 포맷 정리|0.5|이상원|
 |2019-11-26|개발 예정 api 목록 추가|1.0|김경래|
 |2019-12-09|API 목록 추가|1.1|이상원|
+|2019-12-10|Invite API 목록 추가|1.2|고승빈|
 
-* 개발 api 
+### Server Spec
+
+|url 주소|구분|설명|link| 
+|---|---|---|---|
+|/|GET| index.html 파일 조회(single page application) |-|
+|/invite/:ticket| POST | Snug 초대 이메일 통해서 들어온 사용자를 해당 Snug에 가입한다. 가입완료 후, Snug Page 로 리다이렉트한다. | [link](https://github.com/connect-foundation/2019-08/pull/140)|
+
+### API Server Spec 
 
 |url 주소|구분|설명|link| 
 |---|---|---|---|
@@ -18,10 +26,11 @@
 |/api/auth/login|POST|로그인|[link]()|
 |/api/users|POST|유저 생성|[link](https://github.com/connect-foundation/2019-08/issues/98)|
 |/api/users/email/:email|GET|email 존재 여부 확인|[link](https://github.com/connect-foundation/2019-08/issues/99)|
-|/api/invite/${ticket}|POST|초대된 snug에 수락 혹은 거절 전송|[link](https://github.com/connect-foundation/2019-08/issues/147)|
-|/api/users/${email}/email|GET|user email 기반 초대된 snug 목록 조회|[link](https://github.com/connect-foundation/2019-08/issues/146)|
+|/api/users/:email/email|GET|user email 기반 초대된 snug 목록 조회|[link](https://github.com/connect-foundation/2019-08/issues/146)|
+|/api/snug/:snugId/invite|POST| 입력받은 이메일 주소 리스트 기반으로 초대 이메일, 알림 전송 |[link](https://github.com/connect-foundation/2019-08/issues/104)|
+|/api/invite/:ticket|POST|초대된 snug에 수락 혹은 거절 전송|[link](https://github.com/connect-foundation/2019-08/issues/147)|
 
-* 개발 예정 api 목록
+### 개발 예정 api 목록
 
 | method | 주소 | body/query | code | 결과 |  설명 |
 |:----------:|:-----:|:-------:|:------:|:------:|:-------:|
