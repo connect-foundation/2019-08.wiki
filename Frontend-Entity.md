@@ -36,7 +36,8 @@
 |status|string?|
 |role|Role?|
 |description|string?|
-|phoneNumber|string?|
+|phone|string?|
+|email|string?|
 
 *** Role 참고 ***
 ```=javascript
