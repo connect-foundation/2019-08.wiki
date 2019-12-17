@@ -61,7 +61,7 @@
 |---|---|---|
 |id|number|X|
 |contents|string|O|
-|imgSrc|string|O|
+|filePath|string|O|
 |createdAt|Date|X|
 |updatedAt|Date|X|
 
