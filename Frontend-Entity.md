@@ -94,19 +94,23 @@ enum Role{
 #### PathParameter
 
 |필드명|타입|
+|---|---|
 |snugId|number?|
 |channelId|number?|
 
 #### Socket
 
 |필드명|타입|
+|---|---|
 |socket|SocketIOClient.Socket|
 
 #### Thread
 |필드명|타입|
+|---|---|
 |post|Post|
 |replies|Post[]|
 
 #### WebToken<T>
 |필드명|타입|
+|---|---|
 |token|T|
