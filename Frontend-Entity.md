@@ -15,16 +15,22 @@
 |id|number?|
 |name|string?|
 |description|string?|
-|privacy|date?|
+|privacy|boolean?|
+|createdAt|Date?|
+|creatorName|string?|
 
 #### Post
 
 |필드명|타입|
 |---|---|
+|id|number?|
 |createdAt|number?|
 |updatedAt|string?|
 |contents|string?|
 |profile|Profile?|
+|replyCount|string?|
+|room|Channel?|
+|filePath|string?
 
 #### Profile
 
@@ -38,12 +44,13 @@
 |description|string?|
 |phone|string?|
 |email|string?|
+|snugId|number?|
 
 *** Role 참고 ***
 ```=javascript
 enum Role{
     "admin"= "admin";
-    "participant"="participant";
+    "member"="member";
 }
 ```
 
@@ -77,4 +84,29 @@ enum Role{
 |link|string?|
 |createdAt|Date?|
 
+#### ParticipateInfo
 
+|필드명|타입|
+|---|---|
+|channel|Channel|
+|profile|Profile|
+
+#### PathParameter
+
+|필드명|타입|
+|snugId|number?|
+|channelId|number?|
+
+#### Socket
+
+|필드명|타입|
+|socket|SocketIOClient.Socket|
+
+#### Thread
+|필드명|타입|
+|post|Post|
+|replies|Post[]|
+
+#### WebToken<T>
+|필드명|타입|
+|token|T|
