@@ -27,7 +27,7 @@ ___
 #### 기술공유자료
 - [week1](https://github.com/connect-foundation/2019-08/files/3849868/8.-.pdf)
 - [week2](https://github.com/connect-foundation/2019-08/files/3874616/default.pdf)
-- [week5](https://github.com/connect-foundation/2019-08/files/3955606/default.pdf)
+- [week5](https://www.dropbox.com/s/uvfbybiotnm7x3m/%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C%20%281%29.pdf?dl=0)
 
 ---
 ### 기능 목록
