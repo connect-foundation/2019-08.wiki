@@ -21,6 +21,7 @@
 |`connection` | 서버와 연결 | - |
 |`disconnection` | 연결 종료시, Room(소켓)에서 User ID 대한 Connection을 제거한다. | - |
 |`login`| User ID 기반으로 Room(소켓)을 생성한다. | - |
+|`replyPost`|Post Id를 기반으로 Thread를 추가한다.|-|
 
 ## `Snug` Namespace
 
